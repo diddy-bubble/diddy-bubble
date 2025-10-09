@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Laurence Ngoa
+- 👋 Hi, I’m @Laurence Nakounou
 - 👀 I’m interested in BIG DATA, A.I., CLOUD (Azure & AWS)
 - 🌱 I’m currently learning PYTHON and Cloud
 - 💞️ I’m looking to collaborate on Big Data & IA projects
